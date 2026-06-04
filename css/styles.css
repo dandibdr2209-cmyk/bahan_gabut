@@ -11479,6 +11479,13 @@ fieldset:disabled .btn {
     }
 }
 
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     background-image: linear-gradient(rgba(47, 23, 15, 0.65), rgba(47, 23, 15, 0.65)), url("../assets/img/WhatsApp Image 2026-01-06 at 23.21.02.jpeg");
     background-attachment: fixed;
@@ -11495,8 +11502,8 @@ p {
 }
 
 .site-heading {
-    margin-top: 5rem;
-    margin-bottom: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
     text-transform: uppercase;
     line-height: 1;
     font-family: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -11504,19 +11511,42 @@ p {
 
 .site-heading .site-heading-upper {
     display: block;
-    font-size: 2rem;
+    font-size: 1rem;
     font-weight: 800;
 }
 
 .site-heading .site-heading-lower {
-    font-size: 5rem;
-    font-weight: 100;
-    line-height: 4rem;
+    font-size: 2.2rem;
+    font-weight: 500;
+    line-height: 2.2rem;
+    margin-top: 0.5rem;
+}
+
+@media (min-width: 992px) {
+    .site-heading {
+        margin-top: 5rem;
+        margin-bottom: 5rem;
+    }
+    .site-heading .site-heading-upper {
+        font-size: 2rem;
+    }
+    .site-heading .site-heading-lower {
+        font-size: 5rem;
+        font-weight: 300;
+        line-height: 4rem;
+    }
 }
 
 .page-section {
-    margin-top: 5rem;
-    margin-bottom: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+@media (min-width: 992px) {
+    .page-section {
+        margin-top: 5rem;
+        margin-bottom: 5rem;
+    }
 }
 
 .section-heading {
@@ -11525,14 +11555,24 @@ p {
 
 .section-heading .section-heading-upper {
     display: block;
-    font-size: 1rem;
+    font-size: 0.9rem;
     font-weight: 800;
 }
 
 .section-heading .section-heading-lower {
     display: block;
-    font-size: 3rem;
-    font-weight: 100;
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+@media (min-width: 992px) {
+    .section-heading .section-heading-upper {
+        font-size: 1rem;
+    }
+    .section-heading .section-heading-lower {
+        font-size: 3rem;
+        font-weight: 300;
+    }
 }
 
 .bg-faded {
@@ -11667,6 +11707,28 @@ p {
         z-index: 1;
         margin-top: -3rem;
         max-width: 50vw;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .product-item .product-item-title,
+    .product-item .product-item-description {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    .product-item .product-item-title .bg-faded,
+    .product-item .product-item-description .bg-faded {
+        width: 100% !important;
+        padding: 1.5rem !important;
+        text-align: center !important;
+    }
+    .product-item .product-item-title {
+        margin-bottom: 0.5rem !important;
+    }
+    .product-item .product-item-description {
+        margin-top: 0.5rem !important;
     }
 }
 
